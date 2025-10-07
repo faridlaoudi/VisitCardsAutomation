@@ -1,6 +1,5 @@
-./cards
-./business_cards.csv
+cards/
+business_cards.csv
 .DS_Store
 __pycache__/
 .env
-
