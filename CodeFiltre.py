@@ -6,7 +6,7 @@ import pandas as pd
 import cv2
 import numpy as np
 
-
+# required for French characters
 def preprocess(img_path):
     img = cv2.imread(img_path, cv2.IMREAD_COLOR)
     gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
