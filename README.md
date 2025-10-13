@@ -1,0 +1,3 @@
+This document provides a high-level introduction to the VisitCardsAutomation system, a Python-based application that automates the extraction of structured contact information from business card images. The system transforms unstructured visual data (PNG, JPG, JPEG files) into machine-readable CSV records containing fields such as name, title, company, phone, email, and website.
+
+This overview covers the system's dual-processing architecture, core components, and data flow. For detailed setup instructions, see Getting Started. For technical implementation details of individual components, see Component Reference. For deployment considerations, see Deployment Guide.
